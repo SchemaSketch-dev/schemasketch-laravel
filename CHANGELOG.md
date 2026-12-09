@@ -9,10 +9,21 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+## 0.7.5 (2026-12-09)
+
+- Development dependency update: orchestra/testbench 11.3.0 → 11.3.1 (`composer.lock`,
+  used by tests and CI), which also moves laravel/framework 13.45.0 → 13.46.0 and some
+  transitive packages in the lock file. The supported ranges (`^10.0|^11.0` for
+  testbench, `^12.0|^13.0` for Laravel) are unchanged.
+
 ## 0.7.4 (2026-12-09)
 
 - Development dependency update: symfony/finder 8.1.11 → 8.2.0 (`composer.lock`, used by
   tests and CI). The supported range (`^7.0|^8.0`) is unchanged.
+- Development dependency update: laravel/framework 13.42.0 → 13.45.0 (`composer.lock`).
+  Closes GitHub's 14 security alerts, which were about the lock file only; the supported
+  range (`^12.0|^13.0`) is unchanged. (Merged straight to `main` with this release, so it
+  was missing from these notes at first.)
 
 ## 0.7.3 (2026-11-24)
 
