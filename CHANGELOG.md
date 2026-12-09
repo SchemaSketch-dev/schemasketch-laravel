@@ -9,6 +9,11 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+- Development dependency update: orchestra/testbench 11.3.0 → 11.3.1 (`composer.lock`,
+  used by tests and CI), which also moves laravel/framework 13.45.0 → 13.46.0 and some
+  transitive packages in the lock file. The supported ranges (`^10.0|^11.0` for
+  testbench, `^12.0|^13.0` for Laravel) are unchanged.
+
 ## 0.7.4 (2026-12-09)
 
 - Development dependency update: symfony/finder 8.1.11 → 8.2.0 (`composer.lock`, used by
