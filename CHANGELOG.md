@@ -13,6 +13,10 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 - Development dependency update: symfony/finder 8.1.11 → 8.2.0 (`composer.lock`, used by
   tests and CI). The supported range (`^7.0|^8.0`) is unchanged.
+- Development dependency update: laravel/framework 13.42.0 → 13.45.0 (`composer.lock`).
+  Closes GitHub's 14 security alerts, which were about the lock file only; the supported
+  range (`^12.0|^13.0`) is unchanged. (Merged straight to `main` with this release, so it
+  was missing from these notes at first.)
 
 ## 0.7.3 (2026-11-24)
 
