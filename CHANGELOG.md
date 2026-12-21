@@ -9,6 +9,10 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+- Development dependency update: symfony/finder 8.2.0 → 8.2.1 (`composer.lock`, used by
+  tests and CI; bug fixes in its .gitignore pattern matching). No change to the package's
+  supported ranges.
+
 ## 0.7.5 (2026-12-09)
 
 - Development dependency update: orchestra/testbench 11.3.0 → 11.3.1 (`composer.lock`,
