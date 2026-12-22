@@ -9,6 +9,8 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+## 0.7.10 (2026-12-22)
+
 - Development dependency update: orchestra/testbench 11.3.1 → 11.5.0 (`composer.lock`,
   used by tests and CI), which also moves laravel/framework 13.46.0 → 13.48.0,
   guzzlehttp/guzzle 8.6.4 → 8.8.1 and other transitive packages in the lock file. The
