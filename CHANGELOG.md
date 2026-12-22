@@ -9,6 +9,9 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+- CI update: the shivammathur/setup-php GitHub Action 2.40.0 → 2.41.0 (used by the tests
+  and release workflows). No change to the package itself.
+
 ## 0.7.7 (2026-12-22)
 
 - Development dependency update: pestphp/pest 5.3.7 → 5.4.0 (`composer.lock`, used by
