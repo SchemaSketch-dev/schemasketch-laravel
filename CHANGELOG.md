@@ -9,6 +9,8 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+## 0.7.7 (2026-12-22)
+
 - Development dependency update: pestphp/pest 5.3.7 → 5.4.0 (`composer.lock`, used by
   tests and CI), which also moves symfony/console, symfony/process and symfony/string
   8.2.0 → 8.2.1 and some transitive packages in the lock file. The supported ranges are
