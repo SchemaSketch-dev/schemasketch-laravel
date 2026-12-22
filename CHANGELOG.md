@@ -9,6 +9,8 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+## 0.7.9 (2026-12-22)
+
 - Development dependency update: symfony/finder 8.2.1 → 8.2.2 (`composer.lock`, used by
   tests and CI). The supported range (`^7.0|^8.0`) is unchanged.
 
