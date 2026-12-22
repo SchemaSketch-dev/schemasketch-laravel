@@ -9,6 +9,11 @@ dates that section and opens a pull request to `main`; once it is merged,
 
 ## Unreleased
 
+## 0.7.11 (2026-12-22)
+
+- Development dependency update: laravel/pint 1.32.3 → 1.33.0 (`composer.lock`, the code
+  style checker used in development and CI). The supported range (`^1.18`) is unchanged.
+
 ## 0.7.10 (2026-12-22)
 
 - Development dependency update: orchestra/testbench 11.3.1 → 11.5.0 (`composer.lock`,
